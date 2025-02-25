@@ -9,7 +9,7 @@ https://adidas-itlearning.udemy.com/course/aws-developer-associate-practice-exam
   
   Exam 2: https://adidas-itlearning.udemy.com/course/aws-developer-associate-practice-exams/learn/quiz/4852736#overview
   
-  Result:
+  Result: Attempt 1 - 84% correct (55/65) - 1 hour 58 minutes
   
   Exam 3: https://adidas-itlearning.udemy.com/course/aws-developer-associate-practice-exams/learn/quiz/4852738#overview
   
