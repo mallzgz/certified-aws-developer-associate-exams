@@ -57,9 +57,6 @@ https://adidas-itlearning.udemy.com/course/aws-developer-associate-practice-exam
   Exam 4: https://adidas-itlearning.udemy.com/course/aws-certified-developer-associate-dva-c02-practice-exam-f/learn/quiz/6421628#overview
     
   Exam 5: https://adidas-itlearning.udemy.com/course/aws-certified-developer-associate-dva-c02-practice-exam-f/learn/quiz/6421630#overview
-  
-  Result:
-  
+    
   Exam 6: https://adidas-itlearning.udemy.com/course/aws-certified-developer-associate-dva-c02-practice-exam-f/learn/quiz/6421632#overview
     
-  Result:
